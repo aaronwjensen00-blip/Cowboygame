@@ -6,15 +6,21 @@ The game is a single standalone HTML file. Open it in any modern browser with We
 
 ## How to play
 
+**Online:** play at https://aaronwjensen00-blip.github.io/Cowboygame/
+
 **Local:** download or clone this repository, then open `Fayette-County-Sheriff.html` in any browser.
 
-**GitHub Pages:** enable Pages on the `main` branch, serving from the repository root (`/`). The game then runs at:
+`index.html` is the same build as `Fayette-County-Sheriff.html`, so GitHub Pages can serve the game from `main` at the repository root. Keep `Fayette-County-Sheriff.html` for a direct offline download.
 
-https://aaronwjensen00-blip.github.io/Cowboygame/
+Click the canvas to capture the mouse. From the title screen, choose **Free Roam** or **Story Mode**.
 
-`index.html` is the same build as `Fayette-County-Sheriff.html`, so Pages can serve the game at the repo root URL. Keep `Fayette-County-Sheriff.html` for a direct offline download.
+## Story Mode
 
-Click the canvas to capture the mouse, then **Ride Out**.
+**Blood on the Rails** is playable now. Act 1 starts with the mission **Smoke at Muldoon**. Later acts are coming.
+
+## Buildings
+
+Many buildings can be entered. Walk up to a door and press `E` to open it.
 
 ## Controls
 
@@ -25,7 +31,8 @@ Click the canvas to capture the mouse, then **Ride Out**.
 | Left-click | Fire |
 | Right-click, `V`, or `C` | Aim |
 | `1` `2` `3` | Sheriff's Revolver, Coach Gun, Lever-Action Rifle |
-| `E` | Mount / dismount (also enter the Sheriff's Office) |
+| `E` | Mount / dismount, talk, or open a door |
+| `Space` | Jump on foot or horseback |
 | `F` | Arrest |
 | `G` | Posse commands |
 | `H` | Rest and recover |
