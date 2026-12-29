@@ -22,6 +22,15 @@ Click the canvas to capture the mouse. From the title screen, choose **Free Roam
 
 Many buildings can be entered. Walk up to a door and press `E` to open it.
 
+## Riding
+
+Open **Controls** to choose a riding style:
+
+- **Keys steer:** `A` and `D` turn the horse
+- **Horse follows view:** the horse turns with the camera
+
+The same panel has a **Steering sensitivity** slider and a **Riding camera bob** toggle.
+
 ## Controls
 
 | Input | Action |
